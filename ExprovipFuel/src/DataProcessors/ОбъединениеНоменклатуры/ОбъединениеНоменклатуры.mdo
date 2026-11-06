@@ -21,6 +21,14 @@
       <key>ru</key>
       <value>Номенклатура</value>
     </synonym>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
     <attributes uuid="d4a16767-9628-4be9-b717-593464c75e95">
       <name>НоменкатураИсточник</name>
       <synonym>

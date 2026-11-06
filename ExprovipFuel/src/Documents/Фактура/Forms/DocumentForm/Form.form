@@ -1702,6 +1702,35 @@
               <representationInContextMenu>Auto</representationInContextMenu>
             </items>
             <items xsi:type="form:Button">
+              <name>ТранзакцииВыборочноеПрименениеНадбавки</name>
+              <id>163</id>
+              <title>
+                <key>ru</key>
+                <value>Применить надбавку к строкам</value>
+              </title>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <extendedTooltip>
+                <name>ТранзакцииВыборочноеПрименениеНадбавкиРасширеннаяПодсказка</name>
+                <id>164</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <commandName>Form.Command.ВыборочноеПрименениеНадбавки</commandName>
+              <representation>Auto</representation>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <placementArea>UserCmds</placementArea>
+              <representationInContextMenu>Auto</representationInContextMenu>
+            </items>
+            <items xsi:type="form:Button">
               <name>ТранзакцииВыгрузитьНаСайт</name>
               <id>140</id>
               <visible>true</visible>
@@ -2298,6 +2327,23 @@
     <action xsi:type="form:FormCommandHandlerContainer">
       <handler>
         <name>СверкаДанныхСШаблонФактурой</name>
+      </handler>
+    </action>
+    <currentRowUse>Auto</currentRowUse>
+  </formCommands>
+  <formCommands>
+    <name>ВыборочноеПрименениеНадбавки</name>
+    <title>
+      <key>ru</key>
+      <value>Применить надбавку к строкам</value>
+    </title>
+    <id>12</id>
+    <use>
+      <common>true</common>
+    </use>
+    <action xsi:type="form:FormCommandHandlerContainer">
+      <handler>
+        <name>ВыборочноеПрименениеНадбавки</name>
       </handler>
     </action>
     <currentRowUse>Auto</currentRowUse>

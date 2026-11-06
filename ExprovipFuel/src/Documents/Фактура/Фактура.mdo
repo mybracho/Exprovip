@@ -161,6 +161,13 @@
     <usePurposes>PersonalComputer</usePurposes>
     <usePurposes>MobileDevice</usePurposes>
   </forms>
+  <forms uuid="d2e5d12c-8221-4fe7-b6de-6a28a1d31a05">
+    <name>ВыборСтрокНадбавки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выбор строк для надбавки</value>
+    </synonym>
+  </forms>
   <tabularSections uuid="98f1bc9b-38e6-4fe2-b7fd-c447d89fd411">
     <producedTypes>
       <objectType typeId="a20257a5-0bd7-4e37-95f7-713500799fd4" valueTypeId="68d1b696-a780-4f20-8deb-31be5d6e27c7"/>

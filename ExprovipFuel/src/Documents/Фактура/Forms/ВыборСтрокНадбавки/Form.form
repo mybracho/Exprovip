@@ -793,9 +793,7 @@
   </formCommands>
   <parameters>
     <name>ДанныеСтрок</name>
-    <valueType>
-      <types>Array</types>
-    </valueType>
+    <valueType/>
   </parameters>
   <parameters>
     <name>НачальнаяНадбавка</name>
